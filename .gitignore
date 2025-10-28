@@ -1,0 +1,125 @@
+# DeepLearnAssist - .gitignore
+
+# ==================== CRÍTICO: NO SUBIR ====================
+# API Keys y secretos
+.env
+.env.local
+*.key
+secrets/
+
+# ==================== Python ====================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==================== PyTorch / ML ====================
+# Modelos grandes
+models/*.bin
+models/*.safetensors
+models/*.gguf
+*.pth
+*.pt
+*.ckpt
+
+# ==================== Data ====================
+# Papers (muy pesados, descarga local)
+data/papers/*.pdf
+data/papers/*.json
+
+# Embeddings y vectores (regenerables)
+data/embeddings/
+data/faiss_index/
+*.faiss
+
+# Procesados (regenerables)
+data/processed/*.txt
+
+# ==================== Outputs ====================
+outputs/*.py
+outputs/*.txt
+logs/*.log
+
+# ==================== IDE ====================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ==================== OS ====================
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ==================== Otros ====================
+# Backups
+*.bak
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporal
+tmp/
+temp/
+cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
