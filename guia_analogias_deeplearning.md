@@ -815,5 +815,3 @@ def attention(Q, K, V):
 - Papers With Code
 
 ---
-
-**¿Listo para el Día 2? En el próximo paso construiremos el RAG pipeline! 🚀**

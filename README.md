@@ -429,9 +429,7 @@ MIT License - ver archivo LICENSE
 ## 📞 Contacto
 
 ¿Preguntas sobre el proyecto?
-- Email: [tu-email]
-- GitHub Issues: [link]
+- Email: erickdelpieroai@gmail.com / erickdelpieroai@outlook.com
+- GitHub Issues: [[link](https://github.com/Erickdelpiero/)]
 
 ---
-
-**¡Éxito con tu proyecto! 🚀**
