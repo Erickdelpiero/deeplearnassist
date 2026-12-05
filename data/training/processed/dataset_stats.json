@@ -1,0 +1,34 @@
+{
+  "total_raw": 308,
+  "valid": 308,
+  "invalid": 0,
+  "train_size": 211,
+  "val_size": 97,
+  "validation_rate": 1.0,
+  "distribution": {
+    "by_paper": {
+      "AlexNet": 21,
+      "Attention": 21,
+      "BERT": 24,
+      "DDPM": 13,
+      "GAN": 14,
+      "GoogLeNet": 23,
+      "LLaMA": 20,
+      "LSTM": 17,
+      "RAG": 17,
+      "ResNet": 19,
+      "StyleGAN": 23,
+      "UNet": 23,
+      "VAE": 19,
+      "VGG": 19,
+      "ViT": 21,
+      "YOLO": 14
+    },
+    "by_type": {
+      "code_implementation": 71,
+      "technical_comparison": 77,
+      "conceptual_explanation": 79,
+      "practical_application": 81
+    }
+  }
+}
