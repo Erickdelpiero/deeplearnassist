@@ -433,3 +433,6 @@ MIT License - ver archivo LICENSE
 - GitHub Issues: [[link](https://github.com/Erickdelpiero/)]
 
 ---
+## Versión con entrenamiento de modelos
+
+La versión de desarrollo con fine-tuning de GPT-2 (FFT y LoRA), Mistral local, generación del dataset y la interfaz Gradio está en la rama [`version-entrenamiento-nov2025`](../../tree/version-entrenamiento-nov2025).
