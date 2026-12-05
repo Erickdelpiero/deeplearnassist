@@ -1,0 +1,8 @@
+{
+  "model": "GPT-2 (124M)",
+  "train_loss": 3.114177097593035,
+  "eval_loss": 2.5600123405456543,
+  "perplexity": 12.9359769821167,
+  "epochs_completed": 25.0,
+  "total_steps": 350
+}

@@ -1,0 +1,8 @@
+{
+  "model": "GPT-2 Medium (355M)",
+  "train_loss": 2.4180574205943515,
+  "eval_loss": 1.945615530014038,
+  "perplexity": 6.99793815612793,
+  "epochs_completed": 25.0,
+  "total_steps": 350
+}
